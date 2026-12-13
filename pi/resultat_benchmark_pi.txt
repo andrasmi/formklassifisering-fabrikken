@@ -1,0 +1,23 @@
+60 bilder, OpenCV 4.10.0
+
+=== OpenCV (shape_detection.py) ===
+riktig: 25/60   ekstra objekter totalt: 105
+tid per bilde: snitt 3.4 ms, median 3.4 ms, maks 3.9 ms  (ca. 295.5 bilder/s)
+  kamera_venstre   1/30
+  skygge           24/30
+  feil: firkant_kamera_venstre_001_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_002_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_003_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_004_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_005_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_006_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_007_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_008_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_009_jpg -> ['ukjent']
+  feil: firkant_kamera_venstre_010_jpg -> ['ukjent']
+
+=== YOLO (ONNX via OpenCV dnn) ===
+riktig: 60/60   ekstra objekter totalt: 0
+tid per bilde: snitt 321.9 ms, median 317.5 ms, maks 469.0 ms  (ca. 3.1 bilder/s)
+  kamera_venstre   30/30
+  skygge           30/30
